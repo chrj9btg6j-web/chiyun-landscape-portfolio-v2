@@ -1,0 +1,16 @@
+:root {
+  --paper: #efebe2;
+  --paper-deep: #e5dfd2;
+  --ink: #17231f;
+  --ink-soft: #53605a;
+  --line: rgba(23, 35, 31, 0.18);
+  --line-strong: rgba(23, 35, 31, 0.42);
+  --white: #fffdf8;
+  --shadow: 0 24px 70px rgba(21, 29, 25, 0.14);
+  --serif: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif;
+  --sans: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  --mono: 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --max-width: 1480px;
+}
