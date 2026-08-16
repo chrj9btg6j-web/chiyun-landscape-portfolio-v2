@@ -1,6 +1,6 @@
 export const sourceOrigin = 'https://chiyun-landscape-portfolio.sam20131212.chatgpt.site';
 
-export const assetPath = (relativePath) => `/reference-assets/${relativePath}`;
+export const assetPath = (relativePath) => `${import.meta.env?.BASE_URL ?? '/'}reference-assets/${relativePath}`;
 
 export const assets = {
   foundationBoard: assetPath('work/canva/page-05.jpg'),
