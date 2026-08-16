@@ -23,3 +23,9 @@
 - 建立獨立 Git repository 與 GitHub Pages workflow；workflow 尚未推送或啟用。
 - 加入 project-site base path 與 SPA `404.html` fallback，準備支援 GitHub Pages 深層路由。
 - 依 B 模式加入 `noindex`／`nofollow`／`noarchive` meta 與 `robots.txt`；網站仍會是公開連結可存取，不宣稱為私人安全防護。
+
+## 0.2.2 — GitHub Pages route QA
+
+- 以 `import.meta.env.BASE_URL` 統一處理 GitHub Pages 專案路徑，修正深層作品頁回到首頁的問題。
+- 修正站內連結與作品素材在 GitHub Pages 子路徑下的 href／src。
+- Pages source 已設定為 GitHub Actions，並完成正式部署與線上路由驗證。
