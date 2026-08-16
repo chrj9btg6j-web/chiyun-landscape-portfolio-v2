@@ -1,4 +1,4 @@
-import { isInternalPath } from '../app/navigation';
+import { isInternalPath, toSitePath } from '../app/navigation';
 
 export function Link({ to, onNavigate, children, active = false, className = '' }) {
   const handleClick = (event) => {
@@ -8,7 +8,7 @@ export function Link({ to, onNavigate, children, active = false, className = '' 
   };
 
   return (
-    <a href={to} onClick={handleClick} className={`${className} ${active ? 'is-active' : ''}`.trim()}>
+    <a href={toSitePath(to)} onClick={handleClick} className={`${className} ${active ? 'is-active' : ''}`.trim()}>
       {children}
     </a>
   );
