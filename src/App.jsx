@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { getProjectSlug, normalizePath } from './app/navigation';
+import { fromSitePath, getProjectSlug, normalizePath, toSitePath } from './app/navigation';
 import { AboutPage } from './components/AboutPage';
 import { Link } from './components/SiteLink';
 import { OpeningField } from './components/OpeningField';
@@ -39,10 +39,10 @@ function HomePage({ onNavigate }) {
 }
 
 export default function App() {
-  const [path, setPath] = useState(() => normalizePath(window.location.pathname));
+  const [path, setPath] = useState(() => fromSitePath(window.location.pathname));
 
   useEffect(() => {
-    const onPopState = () => setPath(normalizePath(window.location.pathname));
+    const onPopState = () => setPath(fromSitePath(window.location.pathname));
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);
   }, []);
@@ -54,7 +54,7 @@ export default function App() {
 
   const navigate = (nextPath) => {
     if (nextPath === path) return;
-    window.history.pushState({}, '', nextPath);
+    window.history.pushState({}, '', toSitePath(nextPath));
     setPath(normalizePath(nextPath));
     window.scrollTo({ top: 0, behavior: 'auto' });
   };
