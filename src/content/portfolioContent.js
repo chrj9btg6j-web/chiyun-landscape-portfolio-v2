@@ -1,0 +1,387 @@
+import { assets, sourceOrigin } from './assets';
+
+export const source = {
+  primary: sourceOrigin,
+  suppliedDisplayUrl: 'https://chrj9btg6j-web.github.io/ciyunnnnnnnmsl/',
+  suppliedHrefUrl: sourceOrigin,
+  displayUrlFinding: ' suppliedDisplayUrl is a separate 朝陽選課課表規劃 tool; the actual anchor target is the portfolio source.',
+};
+
+export const globalContent = {
+  brand: 'CYC—LA',
+  descriptor: 'Landscape / Urban / Human',
+  footerDescriptor: '陳祺昀・Landscape & Urban Design',
+  period: '2023—2026',
+  homeLabel: '城市 收納庫',
+  homeTitle: ['城市', '收納庫'],
+  homeIntro: '景觀及都市設計系學生｜七個案例包含模型、公園、河岸、微氣候、車站周邊、舊城與人本街道設計。',
+  homePromptLabel: 'Move to read the field',
+  homePrompt: '點擊任一圖片查看完整案例',
+  featuredEyebrow: 'Selected case studies / 2023—2026',
+  featuredTitle: ['五個精選案例，', '說明現場問題', '如何改變入口、路徑與停留位置。'],
+  featuredDescription: '作品包含模型練習、公園與河岸設計、微氣候、車站周邊、舊城與人本街道。進入作品後可依章節查看完整圖說。',
+};
+
+export const archiveFragments = [
+  { key: 'wind', term: '113–2', title: '風行綠蔭', english: 'WIND CORRIDOR', route: '/projects/wind' },
+  { key: 'rail', term: '114–1', title: '彰化站城', english: 'CHANGHUA STATION', route: '/projects/rail' },
+  { key: 'old-city', term: '114–2', title: '臺中舊城', english: 'TAICHUNG OLD CITY', route: '/projects/old-city' },
+  { key: 'guoguang', term: '113–1', title: '國光河岸', english: 'RIVER EDGE', route: '/projects/guoguang' },
+  { key: 'competition', term: 'COMPETITION', title: '豐原廟東', english: 'TEMPLE STREET', route: '/projects/competition' },
+  { key: 'infinite', term: '112–2', title: '無限活力', english: 'ACTIVE LOOP', route: '/projects/infinite' },
+  { key: 'foundation', term: '112–1', title: '尺度感知', english: 'SCALE LAB', route: '/projects/foundation' },
+  { key: 'old-city-node', term: 'URBAN NODE', title: '東協廣場', english: 'ASEAN SQUARE', route: '/projects/old-city' },
+  { key: 'rail-link', term: 'STATION LINK', title: '綠色慢行', english: 'GREEN SPINE', route: '/projects/rail' },
+  { key: 'old-city-exchange', term: '114–2', title: '舊城轉換', english: 'URBAN EXCHANGE', route: '/projects/old-city' },
+  { key: 'competition-block', term: 'NO. 32', title: '人本街道', english: 'WALKABLE BLOCK', route: '/projects/competition' },
+];
+
+export const featuredOrder = ['infinite', 'wind', 'rail', 'old-city', 'competition'];
+
+const figure = (asset, alt, caption, number) => ({ asset, alt, caption, number });
+
+export const aboutContent = {
+  eyebrow: 'About / Chi–Yun Chen',
+  title: '我先記錄人怎麼走、在哪裡停，再判斷路徑與公共空間需要怎麼調整。',
+  identity: ['陳祺昀', '朝陽科技大學・景觀及都市設計系', 'Portfolio 2023—2026'],
+  position: {
+    eyebrow: 'Position / Background',
+    title: '我的設計從行走開始：先理解場地如何運作，再決定應該介入哪裡。',
+    paragraphs: [
+      '我會先確認主要風向、積水低點，以及人實際停留的位置。這些資料用來決定入口、路徑、遮蔭和排水位置，不先設定造型。',
+      '第一學期先用模型比較視線、高差與距離；之後依序處理公園、河岸、微氣候、車站周邊與舊城街區。每個基地都同時包含多項條件：人的移動與停留、地形和排水、風與日照、道路與邊界，其中一項改變，通常會影響其他配置。',
+      '因此，分析資料必須直接改變提案內容。風向會改變入口方向、路徑與遮蔭位置；高差會影響坡道、階梯與行走感受；都市綠軸則要在設計圖中標清站點、街角與步行路線。這些作品仍是課程提案；每項設計決定都會標示依據和仍待驗證的部分。',
+    ],
+  },
+  methods: {
+    eyebrow: 'Method / Working principles',
+    title: '先讀懂一個地方如何被使用，再讓設計回應它。',
+    items: [
+      ['01', '記錄誰經過、在哪裡停', '記下誰從這裡經過、在哪裡停下，以及哪些位置讓人猶豫或感到不安全；同時確認高低差、風、雨水與樹蔭。'],
+      ['02', '比較環境條件與使用方式', '把高低差、日照、風向、積水與通行習慣放在一起比較，再決定入口方向、路徑和遮蔭位置。'],
+      ['03', '先看周邊連接，再檢查步行感受', '先確認街道如何連到周邊，再檢查人的步幅、視線和停留位置，避免局部調整切斷原有路線。'],
+      ['04', '分清楚已知與待補資料', '分開標示現場看到的事、從資料得到的判斷，以及仍需量測或訪談的部分，避免把假設寫成結論。'],
+    ],
+  },
+  learning: {
+    eyebrow: 'Learning scale / 2023—2026',
+    title: '六學期課程',
+    description: '六學期依序處理人的視線與步距、公園活動、河岸高差、微氣候、車站周邊與舊城人流。',
+    prompt: '移動或點選學期，查看每學期的題目與圖面',
+    items: [
+      { term: '112–1', number: '01', title: '景觀設計（一）', subtitle: '視線、距離與空間大小', course: '112–1 / COURSE 2149', description: '用模型比較視線高度、身體距離與空間大小。', body: '用模型比較高點、凹陷、光線與視線，練習判斷空間高度和距離。', route: '/projects/foundation', image: assets.foundationHanddrawn, alt: '一年級景觀設計手繪總評圖說' },
+      { term: '112–2', number: '02', title: '景觀設計（二）', subtitle: '運動路徑與活動節點', course: '112–2 / COURSE 2090', description: '用環狀路徑連接運動、行走與停留位置。', body: '用連續路徑和高差連接運動、行走與停留位置，取代封閉的單一器材區。', route: '/projects/infinite', image: assets.infiniteAerial, alt: '無限活力基地鳥瞰成果' },
+      { term: '113–1', number: '03', title: '景觀設計（三）', subtitle: '公園與河道四公尺高差', course: '113–1 / COURSE 2185', description: '用階梯地形處理公園與河道超過四公尺的高差。', body: '以退縮、階梯和上下層路徑處理公園與河道超過四公尺的高差。', route: '/projects/guoguang', image: assets.guoguangBoard, alt: '國光公園設計圖與模型整合圖板' },
+      { term: '113–2', number: '04', title: '景觀設計（四）', subtitle: '風向、日照、排水與遮蔭', course: '113–2 / COURSE 2125', description: '依風向、日照、排水與樹蔭安排入口和路徑。', body: '依樹冠擺動、地表乾濕和停留位置，調整公園的入口、路徑、遮蔭、鋪面與排水。', route: '/projects/wind', image: assets.windClimate, alt: '風行綠蔭氣流、鋪面入滲與排水分析' },
+      { term: '114–1', number: '05', title: '景觀與都市設計（一）', subtitle: '車站、校園與中軸綠地', course: '114–1 / COURSE 2216', description: '用中軸綠地連接車站、校園與產業空間。', body: '以中軸綠地和慢行路徑連接彰化車站、校園與產業空間。', route: '/projects/rail', image: assets.railMasterplan, alt: '軌機織景分區與總體規劃圖' },
+      { term: '114–2', number: '06', title: '景觀與都市設計（二）', subtitle: '車站、東協廣場與舊城人流', course: '114–2 / COURSE 2240', description: '重新連接車站、東協廣場、電子街與舊城步行路線。', body: '重新連接臺中車站、電子街、東協廣場與舊城街區的步行路線和停留位置。', route: '/projects/old-city', image: assets.oldCityPlan, alt: '臺中舊城設計成果與步行系統提案圖' },
+    ],
+  },
+  capabilities: {
+    eyebrow: 'Capabilities / Tools',
+    title: '能力與工具',
+    items: [
+      ['Spatial reading', '現場記錄、使用行為、行走路線、邊界、高差與環境條件整理'],
+      ['Design development', '設計圖、整體安排、行走路線、模型與使用情境檢查'],
+      ['Representation', '手繪、設計圖、模型、圖板編排、空間示意與資訊排序'],
+      ['Software', 'AutoCAD、SketchUp、Twinmotion、Photoshop、Illustrator、Lumion、GIS'],
+    ],
+  },
+  verifiedRecord: {
+    eyebrow: 'Verified record / 2026 / No. 32',
+    title: '讓廟東的熱鬧，不必再以行人的安全交換。',
+    body: '豐原廟東的魅力來自廟口、市集與沿街店家，但熱鬧的人潮與車流，也在狹窄街道裡彼此擠壓。我們以《豐迴路轉》回到行人的視角，重新梳理穿越街區的路徑、街角停留與店面前的空間。提案不把街道當成只求通過的交通帶，而是希望人能安心走近廟埕、看見店家，也能在轉角找到願意停下來的位置。這份對廟東日常的回應，以《街為人本 廟東再生－台中》參加競賽，獲空間設計組初審晉級。對我們而言，這份認可說明：從真實的使用經驗出發，也能成為城市改變的起點。',
+    linkLabel: '查看官方初審紀錄',
+    link: 'https://www.2026walkable.com/promotion',
+    image: assets.competitionProof,
+    alt: '編號 32、團隊媽媽我要拉大電的官方初審晉級紀錄',
+  },
+};
+
+export const projects = [
+  {
+    slug: 'foundation',
+    number: '01',
+    caseLabel: 'Case 01',
+    term: '一年級上・112–1',
+    category: '基礎',
+    title: '尺度感知',
+    subtitle: '用視線高度檢查空間比例',
+    archiveDescription: '用模型比較高點、凹陷、光線與視線，練習判斷空間高度和距離。',
+    route: '/projects/foundation',
+    hero: {
+      image: assets.foundationBoard,
+      alt: '尺度感知與鼻尖觀景空間設計頁',
+      caption: '概念頁並列模型與空間片段，可比較不同高度、距離和觀看方向。',
+    },
+    intro: '《尺度感知》以鼻尖高度作為觀察起點，使用模型與手繪比較抬高、下凹、聚集和視線開展。這是一項基礎空間練習，不是完整公園提案。',
+    sectionNav: ['專案概覽', '圖面導讀', '設計策略', 'Concept', 'Design', '成果與反思'],
+    overview: {
+      eyebrow: 'Overview / 專案概覽',
+      title: '用模型比較視線高度、身體距離與空間大小',
+      meta: [['學期', '一年級上・112–1'], ['課程', '景觀設計（一） / 2149'], ['題目範圍', '視線高度、身體距離與空間大小'], ['狀態', '課程設計提案']],
+      tags: ['尺寸', '模型', '行走順序', '視線'],
+      problem: ['如何用高差、視線和距離，把身體感受變成可畫、可做模型的空間配置？', '身體感受無法直接標註在圖面上；課題是用可比較的高度、距離和行走路線表達這些差異。'],
+      position: ['先記錄視線高度與身體距離，再用模型檢查高差、開口和行走方向，不先設定造型。', '以鼻尖高度作為觀察起點，用模型和手繪比較比例、視線、聚集距離與行走方向。'],
+    },
+    story: {
+      eyebrow: 'Scroll story / 圖面導讀',
+      title: '三張圖說明視線、高差與行走路線',
+      intro: '向下捲動或選擇步驟，查看圖面中對應的位置；完整原圖仍保留在下方。',
+      images: [
+        figure(assets.foundationBoard, '尺度感知與鼻尖觀景空間設計頁', '概念頁並列模型與空間片段，可比較不同高度、距離和觀看方向。', '01'),
+        figure(assets.foundationHanddrawn, '一年級景觀設計手繪總評圖說', '手繪圖加入植栽、地形與路徑，說明模型練習如何發展成可行走和停留的空間。', '02'),
+      ],
+      steps: [
+        ['01', 'Context', '先從身體辨認空間', '以鼻尖高度作為基準，標出觀看方向，並比較不同高度與距離。'],
+        ['02', 'Concept', '用模型比較高度與距離', '模型用抬高、下凹與聚集三種做法，測試視線範圍和人與人之間的距離。'],
+        ['03', 'Design', '加入行走、停留與植栽', '手繪圖把行走路線、停留位置與植栽加入模型，連接原本分開的空間片段。'],
+      ],
+    },
+    method: {
+      eyebrow: 'Method / 設計策略',
+      title: '用模型檢查比例、視線和停留位置',
+      items: ['以鼻尖高度作為基準，標出觀看方向與高差。', '透過模型比較抬高、下凹與聚集的空間感。', '以手繪補充植栽層次、觀看方向與行走序列。'],
+      spatialTitle: '人在空間裡如何經過？',
+      spatialBody: '行走時，較窄的開口會限制視線，較寬或較高的位置則提供停留和向外觀看的空間。',
+    },
+    contentSections: [
+      { eyebrow: 'Concept / 01', title: '視線高度與身體距離', body: '模型分別測試高度、方向與視線，作為後續空間配置的比較依據。', figures: [figure(assets.foundationBoard, '尺度感知與鼻尖觀景空間設計頁', '概念頁並列模型與空間片段，可比較不同高度、距離和觀看方向。', '01')] },
+      { eyebrow: 'Design / 02', title: '模型與手繪的行走路線', body: '把模型中的高差與距離放入行走路線、停留位置和植栽配置。', figures: [figure(assets.foundationBoard, '尺度感知與鼻尖觀景空間設計頁', '概念頁並列模型與空間片段，可比較不同高度、距離和觀看方向。', '01'), figure(assets.foundationHanddrawn, '一年級景觀設計手繪總評圖說', '手繪圖加入植栽、地形與路徑，說明模型練習如何發展成可行走和停留的空間。', '02')] },
+    ],
+    reflection: {
+      eyebrow: 'OUTCOME / 成果與反思',
+      title: '完成模型與圖面後，還缺哪些基地資料',
+      outcome: ['這次提案建立了什麼？', '成果包含高差、開口、聚集距離和行走方向的模型與圖面，可供後續基地設計使用。'],
+      next: ['下一步仍需要驗證什麼？', '本案是基礎設計練習；現有資料著重概念與表現，基地條件、使用情境與後續驗證仍待補充。'],
+    },
+    previous: { title: '街為人本', meta: '競賽 / 都市・2026・空間設計組初審晉級', route: '/projects/competition' },
+    next: { title: '無限活力', meta: '基礎 / 景觀・一年級下・112–2', route: '/projects/infinite' },
+  },
+  {
+    slug: 'infinite',
+    number: '02',
+    caseLabel: 'Case 02',
+    term: '一年級下・112–2',
+    category: '基礎 / 景觀',
+    title: '無限活力',
+    subtitle: '用連續路徑串聯運動與休息區',
+    archiveDescription: '用連續路徑和高差連接運動、行走與停留位置，取代封閉的單一器材區。',
+    route: '/projects/infinite',
+    hero: { image: assets.infiniteAerial, alt: '無限活力基地鳥瞰成果', caption: '整體鳥瞰呈現閉環路徑與各活動節點的相對位置，作為方案的空間總結。' },
+    intro: '《無限活力》不把運動器材集中在單一區塊，而是用閉環路徑連接不同高度、活動節點與停留位置。使用者可從任一處加入，選擇行走、運動或休息。',
+    sectionNav: ['專案概覽', '圖面導讀', '設計策略', 'Analysis', 'Strategy', 'Outcome', '成果與反思'],
+    overview: {
+      eyebrow: 'Overview / 專案概覽', title: '讓運動不再被器材與邊界切開',
+      meta: [['學期', '一年級下・112–2'], ['課程', '景觀設計（二） / 2090'], ['題目範圍', '公園與戶外運動地景'], ['狀態', '課程設計提案']],
+      tags: ['全齡', '環狀動線', '地景構成', '戶外運動'],
+      problem: ['如何讓不同年齡的使用者沿同一條路徑選擇運動、行走或停留，而不是只使用集中式器材區？', '器材若集中在封閉的單一功能區，不運動的人較少進入，也缺少能連續行走和停留的路線。'],
+      position: ['以可從多處進入的閉環路徑取代分散器材區，並在線路上安排運動與停留節點。', '用閉環動線連接不同高度、運動設施與停留位置，讓使用者能從任一節點加入或離開。'],
+    },
+    story: {
+      eyebrow: 'Scroll story / 圖面導讀', title: '四張圖說明閉環路徑如何連接活動', intro: '向下捲動或選擇步驟，查看圖面中對應的位置；完整原圖仍保留在下方。',
+      images: [
+        figure(assets.infiniteConcept, '無限活力設計概念與配置完整圖說', '總覽圖標示使用者、活動設施、行走路線與停留位置。', '01'),
+        figure(assets.infiniteLoop, '無限活力環狀動線配置過程', '閉環動線連接不同高度與活動節點，可沿路查看坡度、設施與停留位置。', '02'),
+        figure(assets.infiniteDetail, '無限活力活動空間與戶外環境細部', '細部圖面對照活動節點與空間構成，說明閉環系統如何落到具體場景。', '03'),
+        figure(assets.infiniteAerial, '無限活力基地鳥瞰成果', '整體鳥瞰呈現閉環路徑與各活動節點的相對位置，作為方案的空間總結。', '04'),
+      ],
+      steps: [
+        ['01', 'PROBLEM', '運動不只發生在器材上', '課題比較不同使用者與活動需求，檢查單一功能分區造成的出入口和使用限制。'],
+        ['02', 'CONCEPT', '以閉環組織移動', '連續路徑把不同高度與活動節點接成一體，讓使用者可自由加入、離開或重複繞行。'],
+        ['03', 'DESIGN', '讓活動與地景並置', '圖面同時標示停留、運動和植栽位置，說明各節點可支援慢走、跑步、運動或休息。'],
+        ['04', 'OUTCOME', '查看完整閉環路徑', '整體鳥瞰顯示閉環路徑如何連接各項活動設施與停留空間。'],
+      ],
+    },
+    method: {
+      eyebrow: 'Method / 設計策略', title: '用閉環路徑連接不同高度與活動節點', items: ['以閉環動線作為主要行走路線。', '利用高差與節點變化安排不同速度的活動。', '讓器材、停留位置與戶外空間共同構成使用序列。'], spatialTitle: '人在空間裡如何經過？', spatialBody: '使用者可從任一節點加入路徑，依需求選擇行走、運動或停留，繞行時也能看到其他活動區。'
+    },
+    contentSections: [
+      { eyebrow: 'Analysis / 01', title: '使用者與活動邊界', body: '比較運動、停留與移動需求，找出可用同一條路徑連接的位置。', figures: [figure(assets.infiniteConcept, '無限活力設計概念與配置完整圖說', '總覽圖標示使用者、活動設施、行走路線與停留位置。', '01')] },
+      { eyebrow: 'Strategy / 02', title: '閉環動線與高差構成', body: '以閉環作為主要路線，讓使用者可依需求選擇慢走、跑步、運動或停留。', figures: [figure(assets.infiniteLoop, '無限活力環狀動線配置過程', '閉環動線連接不同高度與活動節點，可沿路查看坡度、設施與停留位置。', '01'), figure(assets.infiniteDetail, '無限活力活動空間與戶外環境細部', '細部圖面對照活動節點與空間構成，說明閉環系統如何落到具體場景。', '02')] },
+      { eyebrow: 'Outcome / 03', title: '完整活動地景', body: '從細部節點回到整體鳥瞰，檢視路徑、活動與停留空間的組合。', figures: [figure(assets.infiniteDetail, '無限活力活動空間與戶外環境細部', '細部圖面對照活動節點與空間構成，說明閉環系統如何落到具體場景。', '01'), figure(assets.infiniteAerial, '無限活力基地鳥瞰成果', '整體鳥瞰呈現閉環路徑與各活動節點的相對位置，作為方案的空間總結。', '02')] },
+    ],
+    reflection: { eyebrow: 'OUTCOME / 成果與反思', title: '完成配置與鳥瞰後，仍需驗證全齡使用', outcome: ['這次提案建立了什麼？', '提案把運動設施放在連續路徑上；圖面依序呈現使用者分析、路徑配置、節點設計與整體鳥瞰。'], next: ['下一步仍需要驗證什麼？', '目前成果以課程圖板與空間表現為主；全齡使用需求、設施細節與實際維護條件仍需要更多資料驗證。'] },
+    previous: { title: '尺度感知', meta: '基礎・一年級上・112–1', route: '/projects/foundation' },
+    next: { title: '國光公園', meta: '景觀・二年級上・113–1', route: '/projects/guoguang' },
+  },
+  {
+    slug: 'guoguang', number: '03', caseLabel: 'Case 03', term: '二年級上・113–1', category: '景觀', title: '國光公園', subtitle: '處理公園與河道的四公尺高差', archiveDescription: '以退縮、階梯和上下層路徑處理公園與河道超過四公尺的高差。', route: '/projects/guoguang',
+    hero: { image: assets.guoguangBoard, alt: '國光公園設計圖與模型整合圖板', caption: '設計圖與模型共同標示公園退縮後的階梯、平台、綠地與上下層路徑。' },
+    intro: '《國光公園》以中興大學旁的公園與河岸為題。公園邊界和河道落差超過四公尺，大片邊緣空間因此難以使用；設計退縮公園邊界，並以階梯式地形縮短落差帶，讓原本陡直的分隔逐步轉成可接近、可綠化與可停留的河岸介面。',
+    sectionNav: ['專案概覽', '圖面導讀', '設計策略', 'Design', '成果與反思'],
+    overview: {
+      eyebrow: 'Overview / 專案概覽', title: '以階梯式地形處理四公尺邊界',
+      meta: [['學期', '二年級上・113–1'], ['課程', '景觀設計（三） / 2185'], ['場地', '臺中・國光公園（中興大學旁）'], ['題目範圍', '公園地面與河道高差'], ['狀態', '課程設計提案']],
+      tags: ['河岸', '邊界', '高差', '上下層連接'],
+      problem: ['如何用退縮、階梯與上下層路徑處理公園和河岸之間超過四公尺的高差？', '公園地面與河道落差超過四公尺，使大片邊緣空間難以使用，也限制兩側空間的直接關係。'],
+      position: ['不遮蔽高差，而是用側面圖比較退縮距離、階梯、平台和上下層路徑。', '以退縮、階梯式地形與動線重整作為設計提案，重新組織公園地面與河岸界面的關係。'],
+    },
+    story: {
+      eyebrow: 'Scroll story / 圖面導讀', title: '用設計圖與模型說明三種高差處理', intro: '向下捲動或選擇步驟，查看圖面中對應的位置；完整原圖仍保留在下方。',
+      images: [figure(assets.guoguangBoard, '國光公園設計圖與模型整合圖板', '設計圖與模型共同標示公園退縮後的階梯、平台、綠地與上下層路徑。', '01')],
+      steps: [
+        ['01', 'Context', '從河岸邊界開始', '整合圖板把設計圖與模型放在同一頁，直接比較四公尺高差的處理方式。'],
+        ['02', 'Strategy', '以地形分解高差', '設計把邊界往內退，再加入階梯和平台連接兩側地面，而不是只用道路或邊牆分開。'],
+        ['03', 'Design', '對照設計圖與模型', '設計圖與模型一起標出行走路線如何經過階梯和平台，連到上下層地面。'],
+      ],
+    },
+    method: { eyebrow: 'Method / 設計策略', title: '退縮邊界，加入階梯和上下層路徑', items: ['以地形退縮重新整理公園與河岸的交界。', '用階梯和平台把四公尺高差分成數段。', '重新安排行走路線，讓上下層都能接到階梯和平台。'], spatialTitle: '人在空間裡如何經過？', spatialBody: '提案希望使用者在接近邊界時，能從地形與視線變化理解公園和河岸的相對位置。' },
+    contentSections: [{ eyebrow: 'Design / 01', title: '設計圖、模型與河岸高差', body: '以單張整合圖板對照三種表現，聚焦可被確認的高差與邊界設計。', figures: [figure(assets.guoguangBoard, '國光公園設計圖與模型整合圖板', '設計圖與模型共同標示公園退縮後的階梯、平台、綠地與上下層路徑。', '01')] }],
+    reflection: { eyebrow: 'OUTCOME / 成果與反思', title: '現有圖板能證明什麼，還缺哪些資料', outcome: ['這次提案建立了什麼？', '整合圖板用設計圖與模型標示退縮範圍、階梯、平台和上下層路徑。'], next: ['下一步仍需要驗證什麼？', '目前成果以單張整合圖板為主，基地條件與細部仍待補充，因此不延伸未經核實的設計成效。'] },
+    previous: { title: '無限活力', meta: '基礎 / 景觀・一年級下・112–2', route: '/projects/infinite' },
+    next: { title: '風行綠蔭', meta: '景觀・二年級下・113–2', route: '/projects/wind' },
+  },
+  {
+    slug: 'wind', number: '04', caseLabel: 'Case 04', term: '二年級下・113–2', category: '景觀', title: '風行綠蔭', subtitle: '依風向、日照與排水調整公園配置', archiveDescription: '依樹冠擺動、地表乾濕和停留位置，調整公園的入口、路徑、遮蔭、鋪面與排水。', route: '/projects/wind',
+    hero: { image: assets.windRender, alt: '風行綠蔭公園入口空間透視', caption: '入口透視標示路徑、遮蔭與停留位置，呈現使用者預計從入口走到林下的路線。' },
+    intro: '《風行綠蔭》根據樹冠擺動、地表乾濕、熱感差異和人停留的位置，判斷主要氣流、積水與遮蔭範圍。這些資料直接用來調整入口、路徑、鋪面和植栽。',
+    sectionNav: ['挑戰與立場', '環境分析', '空間策略', '圖面與體驗', '限制與反思'],
+    overview: {
+      eyebrow: 'Overview / 挑戰與立場', title: '圖面有環境分析，配置也必須顯示分析結果',
+      meta: [['學期', '二年級下・113–2'], ['課程', '景觀設計（四） / 2125'], ['題目範圍', '公園與微氣候系統'], ['狀態', '課程設計提案']],
+      tags: ['風環境', '微氣候', '入滲排水', '遮蔭'],
+      problem: ['環境資訊如何真正改變人從哪裡進入、在哪裡停留，以及哪一段路徑可以獲得遮蔭？', '公園配置經常先由活動分區決定，風向、日照與雨水則停留在分析頁。結果是環境資訊被看見了，卻沒有真正改變人從哪裡進入、在哪裡停留，以及哪一段路徑可以獲得遮蔭。'],
+      position: ['本案以風向、日照、排水和樹蔭決定入口、路徑、鋪面與植栽位置。', '依氣流方向調整入口開口，沿樹蔭安排路徑與停留位置，再用透水鋪面和地形坡度處理入滲與排水。現有資料不能證明實際降溫幅度。'],
+    },
+    story: {
+      eyebrow: 'Scroll story / 環境分析', title: '依序檢查風向、日照與排水', intro: '向下滑動查看圖面中對應的位置。',
+      images: [figure(assets.windRender, '風行綠蔭公園入口空間透視', '入口透視標示路徑、遮蔭與停留位置，呈現使用者預計從入口走到林下的路線。', '01'), figure(assets.windBoard, '風行綠蔭完整設計圖板', '完整圖板並列氣流資料與設計圖，說明環境資料如何改變入口、路徑與植栽。', '02'), figure(assets.windClimate, '風行綠蔭氣流、鋪面入滲與排水分析', '分析圖對照氣流、鋪面入滲和排水關係，不宣稱尚未量測的環境成效。', '03')],
+      steps: [
+        ['01', 'Context', '辨認氣流留下的方向', '樹冠擺動、開敞邊界與停留位置提供第一組線索，指向入口與風廊可能調整的方向。'],
+        ['02', 'Analysis', '在同一張圖比較風向、日照與排水', '氣流決定入口開口的方向，日照與樹蔭影響停留位置，雨水流向則影響鋪面和地面坡度。'],
+        ['03', 'Reading', '區分圖面證據與設計意圖', '這些圖面用來確認哪些環境條件已改變配置；尚未量測的溫度、風速與入滲效能，保留為後續驗證。'],
+      ],
+    },
+    method: { eyebrow: 'Method / 空間策略', title: '依氣流調整開口，依樹蔭安排路徑', items: ['留下迎風的開口：主要入口與空間缺口依氣流方向調整，使風廊能進入公園，而不是被完整邊界阻斷。', '依日照和樹蔭安排路徑：路線會經過開敞區、林下和停留點，不只追求最短距離。', '在設計圖標出排水方向：同時檢查透水鋪面、地表坡度、植栽區與雨水流向。'], spatialTitle: '從開口走入林下，溫熱與明暗如何改變？', spatialBody: '空間示意顯示人從開敞入口進入，沿路走到樹蔭和停留點。完整圖板並列氣流資料與設計圖，說明這些資料如何改變入口、路徑和植栽位置。' },
+    contentSections: [{ eyebrow: '圖面與體驗 / 01', title: '從開口走入林下，溫熱與明暗如何改變？', body: '這些是設計圖，不是完工後的使用紀錄。圖面能說明路徑、遮蔭與停留位置，但不能代替溫度、風速或使用行為量測。', figures: [figure(assets.windRender, '風行綠蔭公園入口空間透視', '入口透視標示路徑、遮蔭與停留位置，呈現使用者預計從入口走到林下的路線。', '01'), figure(assets.windBoard, '風行綠蔭完整設計圖板', '完整圖板並列氣流資料與設計圖，說明環境資料如何改變入口、路徑與植栽。', '02'), figure(assets.windClimate, '風行綠蔭氣流、鋪面入滲與排水分析', '分析圖對照氣流、鋪面入滲和排水關係，不宣稱尚未量測的環境成效。', '03')] }],
+    reflection: { eyebrow: 'OUTCOME / 限制與反思', title: '提案建立了方法，尚未證明效能。', outcome: ['這次提案建立了什麼？', '風向、日照和排水資料實際改變了入口、路徑、植栽與鋪面安排。不過，現有資料仍不足以支持降溫幅度、實際風速、入滲量或使用者舒適度等量化結論。'], next: ['下一步仍需要驗證什麼？', '下一步需要補充季節風資料、日照與熱環境模擬、鋪面入滲計算，以及不同時段的使用觀察。結果可能改變樹蔭密度、開口寬度和停留位置。'] },
+    previous: { title: '國光公園', meta: '景觀・二年級上・113–1', route: '/projects/guoguang' },
+    next: { title: '軌機織景', meta: '都市・三年級上・114–1', route: '/projects/rail' },
+  },
+  {
+    slug: 'rail', number: '05', caseLabel: 'Case 05', term: '三年級上・114–1', category: '都市', title: '軌機織景', subtitle: '串聯彰化車站、校園與產業空間', archiveDescription: '以中軸綠地和慢行路徑連接彰化車站、校園與產業空間。', route: '/projects/rail',
+    hero: { image: assets.railVision, alt: '以綠色慢行串聯校園與城市的規劃構想', caption: '整體構想圖標示慢行系統的主要方向，以及車站、校園與產業區的連接位置。' },
+    intro: '《軌機織景》處理彰化車站、校園與產業空間周邊。課程團隊先完成整體分區，小組 A 再設計中軸綠地、主要站點和慢行連接路線。',
+    sectionNav: ['專案概覽', '圖面導讀', '設計策略', 'Context', 'Strategy', 'Design', '成果與反思'],
+    overview: {
+      eyebrow: 'Overview / 專案概覽', title: '用中軸綠地連接車站、校園與產業區',
+      meta: [['學期', '三年級上・114–1'], ['課程', '景觀與都市設計（一） / 2216'], ['場地', '彰化車站、校園與台化轉型區周邊'], ['題目範圍', '車站、校園與產業區周邊'], ['製作方式', '課程團隊協作・小組 A'], ['狀態', '課程都市設計提案']],
+      tags: ['站城整合', '綠色慢行', '都市串聯', '產業空間'],
+      problem: ['如何用連續步行路線與綠地，連接被鐵道和大型產業用地分開的車站、校園與街區？', '車站、鐵道、校園與產業用地彼此分隔，步行路線會在不同區段中斷，公共空間也缺少連接。'],
+      position: ['先完成整體分區，再用中軸綠地和站點把慢行路線落實到車站周邊。', '先整理車站周邊分區，再用中軸綠地連接主要站點，並在節點安排步行、停留與跨越空間。'],
+    },
+    story: {
+      eyebrow: 'Scroll story / 圖面導讀', title: '從總體分區看到中軸綠地與站點', intro: '向下捲動或選擇步驟，查看圖面中對應的位置；完整原圖仍保留在下方。',
+      images: [
+        figure(assets.railVision, '以綠色慢行串聯校園與城市的規劃構想', '整體構想圖標示慢行系統的主要方向，以及車站、校園與產業區的連接位置。', '01'),
+        figure(assets.railMasterplan, '軌機織景分區與總體規劃圖', '總體規劃整理課程團隊的分區架構；本案僅標示可確認的小組A協作資訊。', '02'),
+        figure(assets.railPlan, '彰化車站周邊中軸綠地設計構想圖', '設計圖同時標出中軸綠地、站點與周邊環境，方便查看它們如何連接。', '03'),
+        figure(assets.railDetail, '彰化站城中軸綠地路徑、停留區與邊界設計', '設計圖標出路徑、停留區和城市邊界的距離與高低差，補充整體圖面看不到的細節。', '04'),
+        figure(assets.railAxis, '中軸綠地串連站點環境改善計畫封面', '中軸綠地作為小組A的設計主題，連接整體都市架構與站點環境。', '05'),
+      ],
+      steps: [
+        ['01', 'CONTEXT', '先查看車站周邊分區', '總體規劃標示車站、校園、產業用地與周邊街區的範圍和連接方向。'],
+        ['02', 'POSITION', '用慢行路線連接公共空間', '整體構想用連續步行與自行車路線連接車站、校園和產業區，而不是設置一條獨立綠帶。'],
+        ['03', 'STRATEGY', '建立可辨認的中軸', '中軸綠地連接主要站點，並在同一路線上安排方向指引、步行和停留位置。'],
+        ['04', 'DESIGN', '在設計圖標出路徑與站點', '設計圖標出中軸路線、主要站點與周邊道路，檢查它們如何接入車站空間。'],
+        ['05', 'EXPERIENCE', '檢查路徑、停留區與邊界', '設計圖標示路徑、停留區、道路和建築邊界的高度與距離。'],
+      ],
+    },
+    method: { eyebrow: 'Method / 設計策略', title: '用慢行路徑連接站點與公共空間', items: ['在總體規劃中標出車站、校園、產業用地、道路與公共空間。', '建立中軸綠地，串聯主要站點與慢行路徑。', '用設計圖檢查步行、停留、道路和建築邊界的距離與高低差。'], spatialTitle: '人在空間裡如何經過？', spatialBody: '提案希望使用者沿中軸移動時，能在不同站點辨認方向、停留並理解周邊城市空間的變化。' },
+    contentSections: [
+      { eyebrow: 'Context / 01', title: '車站周邊分區與連接方向', body: '先查看車站周邊分區、道路、公共空間與主要連接方向。', figures: [figure(assets.railMasterplan, '軌機織景分區與總體規劃圖', '總體規劃整理課程團隊的分區架構；本案僅標示可確認的小組A協作資訊。', '01'), figure(assets.railVision, '以綠色慢行串聯校園與城市的規劃構想', '整體構想圖標示慢行系統的主要方向，以及車站、校園與產業區的連接位置。', '02')] },
+      { eyebrow: 'Strategy / 02', title: '中軸綠地與站點串聯', body: '以中軸綠地作為主要慢行路線，標出各站點的位置與相鄰空間。', figures: [figure(assets.railAxis, '中軸綠地串連站點環境改善計畫封面', '中軸綠地作為小組A的設計主題，連接整體都市架構與站點環境。', '01'), figure(assets.railPlan, '彰化車站周邊中軸綠地設計構想圖', '設計圖同時標出中軸綠地、站點與周邊環境，方便查看它們如何連接。', '02')] },
+      { eyebrow: 'Design / 03', title: '路徑、停留位置與高低差', body: '對照整體與局部設計圖，查看行走、停留和城市邊界之間的距離。', figures: [figure(assets.railPlan, '彰化車站周邊中軸綠地設計構想圖', '設計圖同時標出中軸綠地、站點與周邊環境，方便查看它們如何連接。', '01'), figure(assets.railDetail, '彰化站城中軸綠地路徑、停留區與邊界設計', '設計圖標出路徑、停留區和城市邊界的距離與高低差，補充整體圖面看不到的細節。', '02')] },
+    ],
+    reflection: { eyebrow: 'OUTCOME / 成果與反思', title: '課程從單一基地擴大到車站周邊規劃', outcome: ['這次提案建立了什麼？', '成果依序說明整體構想、分區、中軸綠地、站點位置，以及道路和建築邊界的高低差。'], next: ['下一步仍需要驗證什麼？', '本案為課程團隊協作成果；現有資料可確認小組A的分組資訊，但個人負責範圍與其餘分工尚未提供。'] },
+    previous: { title: '風行綠蔭', meta: '景觀・二年級下・113–2', route: '/projects/wind' },
+    next: { title: '舊城流動', meta: '都市・三年級下・114–2', route: '/projects/old-city' },
+  },
+  {
+    slug: 'old-city', number: '06', caseLabel: 'Case 06', term: '三年級下・114–2', category: '都市', title: '舊城流動', subtitle: '修補車站與舊城之間的步行中斷', archiveDescription: '重新連接臺中車站、電子街、東協廣場與舊城街區的步行路線和停留位置。', route: '/projects/old-city',
+    hero: { image: assets.oldCityAerial, alt: '臺中舊城橘色量體、街角與開放空間提案鳥瞰', caption: '提案鳥瞰以橘色量體標示主要節點，可對照周邊街角與開放空間的配置。' },
+    intro: '《舊城流動與轉換》檢查臺中車站、東協廣場、停車空間與舊城街區之間的步行中斷。提案延伸徒步區、增加街角與廣場的停留位置，並以橘色量體和街道綠化標示主要節點。',
+    sectionNav: ['專案概覽', '圖面導讀', '設計策略', 'Context', 'Design', '成果與反思'],
+    overview: {
+      eyebrow: 'Overview / 專案概覽', title: '把轉運人流引導到電子街、東協廣場與舊城',
+      meta: [['學期', '三年級下・114–2'], ['課程', '景觀與都市設計（二） / 2240'], ['場地', '臺中車站、東協廣場與電子街周邊'], ['題目範圍', '舊城街區與公共節點'], ['狀態', '課程都市設計提案']],
+      tags: ['舊城再生', '步行串聯', '公共節點', '轉運人流'],
+      problem: ['如何讓快速通過的轉運人流，也能辨認並進入舊城中的公共空間？', '車站、商業區與舊城彼此相鄰，但步行路線中斷、部分節點封閉，行人也常與車流共用空間。'],
+      position: ['不新設單一大型地標，而是先修補中斷的步行路線，再增加可辨認、可停留的街角和廣場。', '延伸徒步區，增加可停留的街角與廣場，並設置導覽節點連接車站和舊城。'],
+    },
+    story: {
+      eyebrow: 'Scroll story / 圖面導讀', title: '分開查看現況問題與提案圖', intro: '向下捲動或選擇步驟，查看圖面中對應的位置；完整原圖仍保留在下方。',
+      images: [
+        figure(assets.oldCityAsean, '臺中東協廣場現況紀錄', '現況影像顯示轉運人流抵達後面對的入口、道路、店面與停留空間，不與提案圖混用。', '01'),
+        figure(assets.oldCityParking, '臺中舊城停車空間現況與轉換課題拼貼', '現況拼貼聚焦停車空間與周邊步行關係，作為辨認街區斷點的分析素材。', '02'),
+        figure(assets.oldCityDetail, '臺中舊城空間斷裂、節點封閉與人車關係課題整理', '課題圖並列步行中斷、節點封閉和人車衝突，以及各問題的改善方向。', '03'),
+        figure(assets.oldCityGreenStreet, '臺中舊城街道、休憩平台與公共空間提案透視', '提案透視標示街道、平台與停留空間，呈現行人實際可走和可坐的位置。', '04'),
+        figure(assets.oldCityAerial, '臺中舊城橘色量體、街角與開放空間提案鳥瞰', '提案鳥瞰以橘色量體標示主要節點，可對照周邊街角與開放空間的配置。', '05'),
+        figure(assets.oldCityStrategy, '臺中舊城街區串聯與空間轉換策略', '策略圖整理提案範圍與街區串聯方向，從現況斷點推進到可操作的空間關係。', '06'),
+        figure(assets.oldCityPlan, '臺中舊城設計成果與步行系統提案圖', '方案圖呈現步行路徑與主要節點，可與策略圖對照整體關係如何落入街區。', '07'),
+        figure(assets.oldCityShowtime, '臺中舊城廣場、連續路徑與停留平台提案透視', '廣場場景以連續路徑與高低平台組織停留，呈現方案預期的公共空間經驗。', '08'),
+      ],
+      steps: [
+        ['01', 'Context', '從轉運後的第一眼開始', '東協廣場照片顯示人流抵達後面對的入口、街道、店面和停留空間。'],
+        ['02', 'Problem', '把斷點具體標出來', '課題圖整理空間斷裂、節點封閉與人車關係，讓後續策略回到可辨認的現況問題。'],
+        ['03', 'Strategy', '以徒步區、開放空間與導覽重新串聯', '方案以彈性開放空間、延伸徒步區與導覽節點承接活動、跨街區連接與方向辨識；AR 被放在提案中作為即時資訊與空間指引工具。'],
+        ['04', 'Design', '用量體與開放空間辨認方向', '鳥瞰圖呈現橘色量體、街角與開放空間的配置，說明提案如何在街區中建立節點。'],
+        ['05', 'Experience', '讓通過轉成停留', '廣場透視標出連續路徑、座椅和平台，顯示人流可從快速通過改為停留。'],
+      ],
+    },
+    method: { eyebrow: 'Method / 設計策略', title: '用連續步行路線連接街區與停留節點', items: ['以現況觀察辨認東協廣場、停車空間與街區斷點。', '補上中斷的步行路線，連接車站與舊城主要節點。', '以可停留的街道與廣場空間承接不同活動。', '用橘色量體、街角和開放空間標示主要方向。'], spatialTitle: '人在空間裡如何經過？', spatialBody: '使用者離開車站後，可沿導覽路線進入電子街、東協廣場或舊城，也能在街角、平台和廣場停留。' },
+    contentSections: [
+      { eyebrow: 'Context / 01', title: '東協廣場與舊城現況', body: '現況章節只使用東協廣場、停車空間與課題整理圖，避免將提案透視誤作現況證據。', figures: [figure(assets.oldCityAsean, '臺中東協廣場現況紀錄', '現況影像顯示轉運人流抵達後面對的入口、道路、店面與停留空間，不與提案圖混用。', '01'), figure(assets.oldCityParking, '臺中舊城停車空間現況與轉換課題拼貼', '現況拼貼聚焦停車空間與周邊步行關係，作為辨認街區斷點的分析素材。', '02'), figure(assets.oldCityDetail, '臺中舊城空間斷裂、節點封閉與人車關係課題整理', '課題圖並列步行中斷、節點封閉和人車衝突，以及各問題的改善方向。', '03')] },
+      { eyebrow: 'Design / 02', title: '步行串聯、節點與空間提案', body: '依序查看街區串聯圖、方案圖、鳥瞰和近人透視，確認路線與停留節點如何配置。', figures: [figure(assets.oldCityStrategy, '臺中舊城街區串聯與空間轉換策略', '策略圖整理提案範圍與街區串聯方向，從現況斷點推進到可操作的空間關係。', '01'), figure(assets.oldCityPlan, '臺中舊城設計成果與步行系統提案圖', '方案圖呈現步行路徑與主要節點，可與策略圖對照整體關係如何落入街區。', '02'), figure(assets.oldCityAerial, '臺中舊城橘色量體、街角與開放空間提案鳥瞰', '提案鳥瞰以橘色量體標示主要節點，可對照周邊街角與開放空間的配置。', '03'), figure(assets.oldCityGreenStreet, '臺中舊城街道、休憩平台與公共空間提案透視', '提案透視標示街道、平台與停留空間，呈現行人實際可走和可坐的位置。', '04'), figure(assets.oldCityShowtime, '臺中舊城廣場、連續路徑與停留平台提案透視', '廣場場景以連續路徑與高低平台組織停留，呈現方案預期的公共空間經驗。', '05')] },
+    ],
+    reflection: { eyebrow: 'OUTCOME / 成果與反思', title: '提案增加停留位置，仍需驗證實際使用', outcome: ['這次提案建立了什麼？', '成果依序呈現現況問題、街區串聯方法、總體鳥瞰、街角和廣場透視。'], next: ['下一步仍需要驗證什麼？', '目前圖面可支持現況觀察與空間提案，但使用者研究、營運方式、個人分工與實際執行條件仍待補充。'] },
+    previous: { title: '軌機織景', meta: '都市・三年級上・114–1', route: '/projects/rail' },
+    next: { title: '街為人本', meta: '競賽 / 都市・2026・空間設計組初審晉級', route: '/projects/competition' },
+  },
+  {
+    slug: 'competition', number: 'A1', caseLabel: 'Case A1', term: '2026・空間設計組初審晉級', category: '競賽 / 都市', title: '街為人本', subtitle: '廟東再生-台中', archiveDescription: '為豐原廟東街區重新安排行人動線、街角停留空間與店面前的人行範圍。', route: '/projects/competition',
+    hero: { image: assets.competitionBoard, alt: '豐迴路轉廟東街區完整競賽圖板', caption: '完整競賽圖板；官方題名為《街為人本 廟東再生-台中》，圖板題名為《豐迴路轉》。' },
+    intro: '本案由團隊「媽媽我要拉大電」以參賽編號 32 提交，官方題名為《街為人本 廟東再生-台中》，圖板題名為《豐迴路轉》。提案處理豐原廟東街區的行人動線、街角和店面前空間；官方資料確認結果為空間設計組初審晉級。',
+    sectionNav: ['專案概覽', '圖面導讀', '設計策略', 'Design', 'Recognition', '成果與反思'],
+    overview: {
+      eyebrow: 'Overview / 專案概覽', title: '先把路權還給街上的人',
+      meta: [['學期', '2026・空間設計組初審晉級'], ['課程', '115 年人本環境全國大專院校學生競賽'], ['場地', '臺中・豐原廟東街區'], ['題目範圍', '人本街道與商業街區'], ['製作方式', '團隊：媽媽我要拉大電・參賽編號 32'], ['狀態', '空間設計組初審晉級'], ['核實紀錄', '115 年人本環境學生競賽・空間設計組初審晉級']],
+      tags: ['人本街道', '廟東', '街區再生', '初審晉級'],
+      problem: ['如何在廟東街區的商業活動與通行需求之間，重新整理行人可使用的公共空間？', '廟東街區同時承接商業活動與通行需求，提案需要在有限街道空間中重新辨認行人與公共節點的位置。'],
+      position: ['優先連接中斷的人行路線並改善街角，不以單一造型作為主要方案。', '作品重新安排行人路線、街角和店面前空間；官方題名為《街為人本 廟東再生-台中》，圖板題名為《豐迴路轉》。'],
+    },
+    story: {
+      eyebrow: 'Scroll story / 圖面導讀', title: '查看街角、行人穿越與店面前空間', intro: '向下捲動或選擇步驟，查看圖面中對應的位置；完整原圖仍保留在下方。',
+      images: [figure(assets.competitionBoard, '豐迴路轉廟東街區完整競賽圖板', '完整競賽圖板；官方題名為《街為人本 廟東再生-台中》，圖板題名為《豐迴路轉》。', '01'), figure(assets.competitionProof, '官方空間設計組初審晉級名單第 32 號', '官方名單可核實參賽編號 32 與空間設計組初審晉級；此紀錄只代表該階段結果。', '02')],
+      steps: [
+        ['01', 'Context', '查看廟東街區的人行問題', '圖板標示行人動線、街角、穿越位置與店面前空間，列出《豐迴路轉》要處理的問題。'],
+        ['02', 'Design', '用一張圖板整理問題、方法與提案', '完整圖板依序呈現現況問題、改善方法與空間提案；官方參賽題名與圖板題名分別標示。'],
+        ['03', 'Recognition', '只陳述可核實的晉級結果', '官方名單可確認團隊、參賽編號 32 與空間設計組初審晉級，不延伸為其他競賽結果。'],
+      ],
+    },
+    method: { eyebrow: 'Method / 設計策略', title: '從路口到廟埕，重整人行連續性', items: ['補上中斷的人行路線並調整街角空間。', '以節點空間承接商業活動與停留需求。', '調整店面前空間、行人穿越位置與街角停留區。'], spatialTitle: '人在空間裡如何經過？', spatialBody: '提案希望行人在穿越街區時，能更清楚辨認路徑、街角與可停留的位置。' },
+    contentSections: [
+      { eyebrow: 'Design / 01', title: '廟東街區人本再生方案', body: '完整競賽圖板包含問題、改善方法與空間提案；網站不增加圖面未提供的設計資訊。', figures: [figure(assets.competitionBoard, '豐迴路轉廟東街區完整競賽圖板', '完整競賽圖板；官方題名為《街為人本 廟東再生-台中》，圖板題名為《豐迴路轉》。', '01')] },
+      { eyebrow: 'Recognition / 02', title: '官方初審晉級紀錄', body: '以官方名單核實團隊、編號與組別結果，並清楚限定為初審晉級。', figures: [figure(assets.competitionProof, '官方空間設計組初審晉級名單第 32 號', '官方名單可核實參賽編號 32 與空間設計組初審晉級；此紀錄只代表該階段結果。', '01')] },
+    ],
+    reflection: { eyebrow: 'OUTCOME / 成果與反思', title: '官方資料確認為空間設計組初審晉級', outcome: ['這次提案建立了什麼？', '作品完成競賽圖板並以參賽編號 32 列於官方空間設計組初審晉級名單。'], next: ['下一步仍需要驗證什麼？', '現階段僅陳述圖板與官方名單可核實的內容，不延伸為其他階段或名次。'] },
+    verifiedLink: { label: '查看可核實的官方紀錄', href: 'https://www.2026walkable.com/promotion' },
+    previous: { title: '舊城流動', meta: '都市・三年級下・114–2', route: '/projects/old-city' },
+    next: { title: '尺度感知', meta: '基礎・一年級上・112–1', route: '/projects/foundation' },
+  },
+];
+
+export const projectBySlug = Object.fromEntries(projects.map((project) => [project.slug, project]));
+
+export const archiveCases = projects.map((project) => ({
+  slug: project.slug,
+  number: project.number,
+  title: project.title,
+  subtitle: project.subtitle,
+  archiveDescription: project.archiveDescription,
+  category: project.category,
+  term: project.term,
+  route: project.route,
+  hero: project.hero,
+}));
